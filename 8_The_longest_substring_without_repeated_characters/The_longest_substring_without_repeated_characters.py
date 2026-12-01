@@ -1,3 +1,4 @@
+# 注意这道题的滑动窗口长度是动态变化的
 # 区分子串和子序列，子串必须连续，子序列不必连续，但必须保持原有的相对顺序
 class Solution:
     def length0fLongestSubstring(self, s:str) -> int:
